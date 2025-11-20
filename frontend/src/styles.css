@@ -1,0 +1,65 @@
+:root{ --accent:#2b6cb0; --muted:#666 }
+body{ font-family: Inter, system-ui, Arial, sans-serif; margin:0; padding:0; background:#f7fafc; color:#111 }
+.header{ background:var(--accent); color:white; padding:1rem }
+.header h1{ margin:0; font-size:1.1rem }
+.main{ padding:1rem }
+.productos-header{ display:flex; gap:1rem; align-items:center; justify-content:space-between }
+.productos-table{ width:100%; border-collapse:collapse; margin-top:1rem }
+.productos-table th, .productos-table td{ padding:0.5rem; border:1px solid #e2e8f0; text-align:left }
+.producto-form{ display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; background:white; padding:1rem; border:1px solid #e2e8f0; margin-top:1rem }
+.producto-form label{ display:flex; flex-direction:column; font-size:0.9rem }
+.producto-form input{ padding:0.4rem; border:1px solid #cbd5e1; border-radius:4px }
+.form-actions{ grid-column:1 / -1; display:flex; gap:0.5rem; justify-content:flex-end }
+button{ background:var(--accent); color:white; border:none; padding:0.4rem 0.6rem; border-radius:4px; cursor:pointer }
+button[type="button"]{ background:#718096 }
+.error{ color:#c53030 }
+
+/* Layout and Dashboard styles */
+.layout { display:flex; min-height:100vh; }
+.sidebar { width:220px; background:linear-gradient(180deg,#5a67d8,#6b46c1); color:#fff; padding:1rem; box-shadow:2px 0 6px rgba(0,0,0,0.06) }
+.sidebar .brand { text-align:center; margin-bottom:1rem }
+.sidebar .logo { font-size:1.6rem; }
+.sidebar .title { font-weight:700; margin-top:6px }
+.sidebar .subtitle { font-size:0.85rem; opacity:0.9 }
+.menu { display:flex; flex-direction:column; gap:6px; margin-top:1rem }
+.menu button { background:transparent; color:#fff; border:none; text-align:left; padding:0.5rem 0.4rem; border-radius:6px; cursor:pointer }
+.menu button.active, .menu button:hover { background:rgba(255,255,255,0.08) }
+
+.main-area { flex:1; display:flex; flex-direction:column; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#fff; border-bottom:1px solid #e6eef7 }
+.topbar h1 { margin:0; font-size:1rem }
+.user { color:#6b7280 }
+
+.main { padding:20px; background:#f3f6fb; flex:1 }
+
+/* Dashboard specific */
+.dashboard-cards { display:grid; grid-template-columns: repeat(4, 1fr); gap:16px; margin-bottom:16px }
+.card { background:#fff; padding:16px; border-radius:8px; box-shadow:0 4px 12px rgba(15,23,42,0.04) }
+.card-title { font-size:0.85rem; color:#718096 }
+.card-value { font-size:1.2rem; font-weight:700; margin-top:6px }
+.card-sub { font-size:0.8rem; color:#a0aec0; margin-top:6px }
+.card.danger { border-left:4px solid #f56565; }
+
+.dashboard-grid { display:grid; grid-template-columns: 2fr 1fr; gap:16px }
+.card-panel { background:#fff; padding:16px; border-radius:8px; box-shadow:0 4px 12px rgba(15,23,42,0.04) }
+.small-table { width:100%; border-collapse:collapse }
+.small-table th, .small-table td { padding:8px; border-bottom:1px solid #edf2f7; text-align:left; font-size:0.9rem }
+.empty { text-align:center; padding:30px; color:#9aa7b8 }
+
+.actions-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px }
+.actions-list button { width:100%; text-align:left; padding:10px; border-radius:6px; border:1px dashed #e2e8f0; background:#6b7280; cursor:pointer }
+
+@media (max-width:900px) {
+	.sidebar { display:none }
+	.dashboard-cards { grid-template-columns: repeat(2, 1fr) }
+	.dashboard-grid { grid-template-columns: 1fr }
+}
+
+/* Login styles */
+.login-page { display:flex; align-items:center; justify-content:center; min-height:80vh; padding:2rem }
+.login-form { width:320px; background:#fff; padding:20px; border-radius:8px; box-shadow:0 6px 24px rgba(15,23,42,0.08) }
+.login-form h2 { margin-top:0; margin-bottom:12px }
+.login-form label { display:block; font-size:0.9rem; margin-bottom:8px }
+.login-form input { width:100%; padding:8px; margin-top:6px; margin-bottom:12px; border:1px solid #e2e8f0; border-radius:6px }
+.login-form .form-actions { display:flex; justify-content:flex-end }
+.login-hint { margin-top:10px; font-size:0.85rem; color:#718096 }
